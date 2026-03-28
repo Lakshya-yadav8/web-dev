@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("Image/backgroundImage.jpg");
+    background-position: center center;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    height: 70vh;
+    position: relative;
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    opacity: 0.69;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    height: 100px;
+}
+
+nav img {
+    color: red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: 'Martel Sans', sans-serif;
+    height: calc(100% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+    padding: 0px 30px;
+    max-width: 38vw;
+    margin: auto;
+}
+
+.hero>:nth-child(1) {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bolder;
+    font-size: 25px;
+    text-align: center;
+}
+
+.hero>:nth-child(2) {
+    font-weight: 500;
+    font-size: 24px;
+    text-align: center;
+}
+
+.hero>:nth-child(3) {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+}
+
+.separation {
+    height: 5px;
+    background-color: rgb(46, 44, 44);
+    z-index: 20;
+
+}
+
+.btn {
+    padding: 3px 8px;
+    font-weight: 400;
+    color: white;
+    background-color: rgba(248, 243, 243, 0.021);
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+    font-weight: 400;
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.main input {
+    padding: 7px 101px 8px 14px;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+.container {
+    width: 100%;
+    height: 350px;
+    max-width: 700px;
+    margin-top: 30px;
+    margin-left: 9vw;
+    margin-right: 12vw;
+
+}
+
+.section-title {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    width: 77vw;
+
+}
+
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    position: relative;
+    flex: 0 0 auto;
+    height: 303px;
+    border-radius: 8px;
+    overflow: visible;
+    padding: 15px 10px;
+}
+
+.card img {
+    width: 200px;
+    height: 276px;
+    object-fit: fill;
+    display: block;
+    border-radius: 8px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    z-index: 10;
+    box-shadow: auto;
+}
+
+.number {
+    position: absolute;
+    bottom: 19px;
+    left: 2px;
+    font-size: 100px;
+    font-weight: 700;
+    -webkit-text-stroke: 1px white;
+    text-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+.container2 {
+    margin-top: 30px;
+    margin-left: 9vw;
+    margin-right: 12vw;
+    height: 423px;
+    width: 81vw;
+    overflow: hidden;
+}
+
+.section {
+    display: flex;
+    gap: 10px;
+    height: 300px;
+    width: 80vw;
+    color: white;
+}
+
+.card2 {
+    /* border: 1px solid green; */
+    /* width: 294px;
+    height: 278px;
+    padding: 16 24 16 28px; */
+    width: 45vw;
+    height: 150px;
+    padding: 24px 16px 128px 16px;
+    border-radius: 21px;
+    margin-top: 4px;
+    flex: 10px 10px 10px 10px;
+    background: linear-gradient(180deg, #0c0c1f 50%, #1f1222 90%);
+    /* display: flex;
+    flex-direction: column;
+    justify-content:space-around; */
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+
+}
+
+.card2 h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.card2 p {
+    color: rgba(255, 255, 255, 0.7);
+    font-family: unset;
+    font-weight: 400;
+}
+
+.smallimg {
+    position: relative;
+    left: 186px;
+    top: 75px;
+}
+
+.faq {
+    background: black;
+    color: white;
+    margin-left: 9vw;
+}
+
+.faq h2 {
+    /* text-align: center; */
+}
+
+.faqbox {
+    transition: all 1s ease-out;
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 24px;
+    max-width: 77vw;
+    /* margin: 34px auto; */
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-family: inherit;
+    cursor: pointer;
+    color: white;
+}
+
+.faqbox:hover {
+    background-color: #414141
+}
+
+footer {
+    color: white;
+    margin-left: calc(9vw - 14px);
+    padding: 14px;
+    max-width: 60vw;
+}
+
+footer .Questions {
+    padding: 34px 0px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
+@media screen and (max-width: 1100px) {
+    nav{
+        max-width: 90vw;
+    }
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .hero>:nth-child(1) {
+        font-size: 15px;
+    }
+     .hero>:nth-child(2) {
+        font-size: 14px;
+    }
+     .hero>:nth-child(3) {
+        font-size: 14px;
+    }
+    .hero-buttons{
+        display: flex;
+        flex-direction: column;
+
+    }
+    footer{
+        max-width: 90vw;
+    }
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    align-items: center;
+}
+
+footer a {
+    font-size: 14px;
+    color: white;
+}
